@@ -1,0 +1,773 @@
+\documentclass[12pt,a4paper]{report}
+\usepackage{amsmath}
+\usepackage{siunitx}
+\usepackage{listings}
+\usepackage{hyperref}
+\usepackage{booktabs}
+
+\lstset{
+    language=C,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{blue},
+    stringstyle=\color{orange},
+    commentstyle=\color{gray},
+    numbers=left,
+    numberstyle=\tiny,
+    frame=single,
+    breaklines=true,
+    breakatwhitespace=true,
+    columns=fullflexible
+}
+
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{graphicx} % Required for inserting images
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{3}
+
+\title{Project Shadow Flight}
+\author{Edwin Mwiti}
+\date{\today}
+
+\begin{document}
+
+\maketitle 
+\pagenumbering{roman}
+\tableofcontents
+\listoffigures
+\listoftables
+\newpage
+
+\pagenumbering{arabic}
+
+\chapter{Introduction}
+
+I will admit, and let me get this out of the way, that as much as it is not the proper way to write an introduction to a technical paper, material contained herein is  material I have myself done for the first time, techniques I have iterated severally over months of design, frustrations with budget constraints, magic smoke with no spare boards and several black walls on my skills. This paper carries the silent nights with company of slow music and impostor syndrome to get my mind in the right state to design. The excited weekend afternoons where my whole body is in sync to try out a new embedded design technique I just thought of, or read from some blog somewhere. Fatigued evenings after long hours of work when my mind is totally exhausted and cannot get into flow state. Needless to say, there are days when I started side-side projects in an effort to forget this one, but I always came back to it. As much as a lot of time was taken to deliver this project, I appreciate the fact that it was one of my best side projects I have done in my career, as at the moment of writing. I will admit, there are times I have given up on the project by far due to the quantities of work needed to get it done. However, I am super impressed by the tenacity of human intent, which I have struggled with before, but finally I get to ship my first amateur cubesat project. 
+Looking back, it took sheer effort to ship at least a working version of this amateur cubesat. And I am grateful for that.
+
+\vspace{1cm}
+Consequently, this paper will summarize a side project I have been building for the past several months. Almost 2 years at the time of writing this. Parkinson's Law states that work expands to fill in the time aloted for its completion, and that is exactly what happened on this project. If you decide to go ahead to read this paper, take it as a learning journey, as I have tried to document all my learning to the best of my ability. Most designs herein are not optimized at all, however, they work. I trust you will get to steal a technique or two, and hopefully inspire you as you start or go ahead with your next system design project.
+
+\vspace{1cm}
+I set out to design a 1U(1 unit) amateur cubesat for earth observation and tech demo in a span of 1 year, with as much cost optimization as possible. That was the goal of this project. This project was motivated by the curiosity to learn about space systems, especially cubesats, mission design softwares and space embedded jargon in general, and try to replicate a simple yet functional amateur cubesat. This cubesat is an amateur cubesat in the sense that I have no prior professional space systems training, nor do I have the qualifications to design a cubesat that can actually fly. However, I have systems engineering knowledge and being and embedded systems developer, my whole approach is based on the premise of embedded systems. 
+
+\vspace{1cm}
+On the side of cost optimization, as I will explain in detail later, none of the components used in this project are rad-hard(radiation hardened); All are COTS (commercial off-the-shelf) components. Get to compare cost of COTS and rad-hard components and you will justify this decision for me. Materials used are easily available development kits and components designed for hobbyists and sometimes designed for cheap consumer products.
+
+\vspace{1cm}
+This cubesat is dubbed Project Shadow Flight. A homemade 1U cubesat designed and built using FreeRTOS on STM32 family of controllers. It follows a hybridized nature of design, using a custom PC-104 connection architecture for board stacking, and locally 3D-printed structure. Many design cost-cuttings were done to improve the scope of work. The name "shadow-flight" came actually from a phrase in a movie I was watching at that moment when I deceided to create this project. Enjoy learning the implementation in the rest of the chapters. 
+
+\section{Orbit Profile}
+\section{Lifetime Expectations}
+\section{Communication Constraints}
+\section{Power Budget Constraints}
+\section{Capital Budget Constraints}
+
+\chapter{Mission Design}
+The primary mission for this cubesat is earth observation(EO). It is designed to operate in LEO(Low Earth Orbit). The cubesat captures images over a given area, on a sun-synchronous orbit, depending on the received command from ground station. These images are then compressed, stored and transmitted back to a custom built ground station when the cubesat passes over the ground station view coordinates.No major image processing is done aboard the cubesat so as to save power and processing power for other critical tasks of the sat. 
+
+\section{Mission Goals}
+The following items list the major mission goals:
+\begin{enumerate}
+\item Perform earth observation for urban growth in pre-programmed areas
+\item Validate  radio based communication between cubesat and ground station
+\item Validate custom packet transmission protocol for telemetry(TM) data and telecommands(TC) 
+\item Validate designed attitude determination and control techniques 
+\item Demonstrate data collection, storage and transmission from and to space 
+\item Demonstrate fault detection, isolation and recovery(FDIR) for amateur cubesats
+\item Demonstrate robust firmware design techniques for safety-critical systems 
+\item Demonstrate stacked PCB(printed circuit board) design ability
+\item Demonstrate scalable system design testing and validation techniques
+\end{enumerate}
+
+\section{Orbit Profile}
+\section{Lifetime Expectations}
+\section{Communication Constraints}
+\section{Power Budget Constraints}
+\section{Capital Budget Constraints}
+
+\chapter{System Design}
+
+\section{System Overview}
+\subsection{Mission Objective}
+\subsection{Operational Concept}
+\subsection{System Requirements Summary}
+\subsection{Design Constraints}
+\subsection{System Architecture Block Diagram}
+\subsection{Operational Modes}
+\subsection{Subsystem Interfaces}
+\subsection{Redundancy Philosophy}
+\subsection{Safety Philosophy}
+
+\section{Onboard Computer}
+hello
+\subsection{Processor Selection Rationale}
+\subsection{Microcontroller Architecture}
+\subsection{Clock System Architecture}
+\subsection{Memory Architecture}
+\subsection{Flash Layout}
+\subsection{SRAM Allocation}
+\subsection{Non-Volatile Data Storage}
+\subsection{Peripheral Allocation}
+\subsection{Interrupt Architecture}
+\subsection{Boot and Reset Strategy}
+\subsection{Watchdog Implementation}
+\subsection{Timekeeping Architecture}
+\section{Communication and Data Handling} %
+\subsection{Communication Architecture Overview}
+\subsection{Radio Hardware Interface}
+\subsection{Frequency Plan}
+\subsection{Modulation Scheme}
+\subsection{Link Budget Parameters}
+\subsection{Packet Structure Definition}
+\subsubsection{Telemetry Packet Format}
+\subsubsection{Command Packet Format}
+\subsection{Error Detection and Correction}
+\subsection{Uplink Command Validation}
+\subsection{Telemetry Scheduling}
+\subsection{Data Buffering Strategy}
+\subsection{Onboard Data Storage}
+\subsection{Sequence Management}
+
+\subsection{Communication Modes}
+
+\subsection{Ground Segment Interface}  
+
+
+\section{Attitude Determination and Control Unit}  
+
+\subsection{ADCS Architecture Overview}
+
+\subsection{Sensor Suite}
+\subsubsection{Magnetometer}
+\subsubsection{Gyroscope}
+\subsubsection{Accelerometer}
+\subsubsection{Sun Sensors}
+\subsubsection{Negative Temperature Coefficient Sensors}
+\subsection{Sensor Calibration Strategy}
+\subsection{Sensor Data Filtering}
+\subsection{Reference Frames}
+\subsection{Attitude Representation}
+\subsection{Attitude Estimation Algorithm}
+\subsection{Control Algorithm Implementation}
+\subsection{Detumbling Mode}
+\subsection{Actuator Architecture}
+\subsubsection{Magnetorquer Design}
+\subsubsection{Driver Electronics}
+\subsection{Control Authority Analysis}
+\subsection{ADCS Operational Modes}
+\subsection{ADCS Fault Handling}
+
+\section{Electrical Power Supply}
+to add
+\subsection{EPS Architecture Overview}
+to add
+\subsection{Solar Array Configuration}
+\subsection{Power Generation Analysis}
+\subsection{Maximum Power Point Strategy}
+\subsection{Battery Selection}
+\subsection{Battery Management System}
+\subsection{Charge Control Strategy}
+\subsection{Discharge Protection}
+\subsection{Power Distribution Architecture}
+\subsection{Voltage Regulation}
+\subsection{Load Switching Strategy}
+\subsection{Power Monitoring}
+\subsection{Power Budget Summary}
+\subsection{Eclipse Operation Strategy}
+\subsection{Low Power Mode Strategy}
+
+\section{Payload}
+\subsection{Payload Mission Objectives}
+The objective of payload is just one:
+\begin{enumerate}
+\item Capture low-res single still shots at a regular interval for the duration of the pass, and store these snapshots in a designated folder on SD card 
+\end{enumerate}
+
+\subsection{Payload Functional Requirements}
+The functional requirements of the payload are as follows: 
+\begin{enumerate}
+\item Continously monitor FreeRTOS heap usage 
+\item Continously monitor the board core temperature (die temperature) to register any huge changes in the ambient temperature
+\item Monitor SD card free and used memory to determine when to perform a cyclic storage of photos 
+\item Receive payload operation commands from OBC in order to control the mode of operation of capturing images
+\end{enumerate}
+
+\subsection{Electrical Interface}
+\subsection{Data Interface}
+\subsection{Mechanical Interface}
+\subsection{Power Consumption Profile}
+\subsection{Operational Constraints}
+\subsection{Payload Activation Logic}
+\subsection{Data Collection Strategy}
+\subsubsection{Core temperature reading}
+Every STM32 board comes with a temperature sensor connected to a dedicated ADC channel. This can easily be found in the datasheet. Payload used for this project employs STM32F407VGT6 controller, and according to its datasheet, the image below shows where internal temperature sensor is connected.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{images/temp_sensor.png}
+    \caption{Internal temperature sensor ADC channel}
+    \label{}
+\end{figure}
+
+The ADC channel is then enabled in STM32CubeIDE. Further, the sampling time is set to be greater than 17us, as advised in the datasheet. The timer setup is explained shortly below.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{images/temp_channel_config.png}
+    \caption{Internal temperature sensor ADC channel configuration}
+    \label{}
+\end{figure}
+
+
+In this system, the sampling frequency of the core temperature is set to 50Hz, which means that we will get a new reading after ~20ms, depending on clock accuracy. For this sampling rate, we use a timer to trigger the source for ADC channels. Further, since the supply voltage (VREFINT) is used to supply voltage to ADC system, we continuously monitor it to offset any fluctuations in the supply voltage. 
+
+\subsubsection{Setting up the timer}
+Timer 3 is used to trigger an event ever 20ms. I have set my main clock to use 8MHz HSE crystal, and prescaled the timer 3 clock to 6.25MHz. As seen in the image below, AHB1 is used to control timer 3 clock. 
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{images/clock_config.png}
+    \caption{STM32F407VGT6 clock configuration}
+    \label{fig:placeholder}
+\end{figure}
+
+The formula below is used to calculate the required ARR(auto-reload register) value and PSC(prescaler) values:
+
+\[
+f = \frac{Clock timer frequency}{(PSC + 1)(ARR + 1)}
+\]
+
+On calculation, values for ARR and PSC are 59999 and 1 respectively. These values can solve to different figures depending on the clock frequency you use, but you will still get a 20ms period.
+
+
+To make this calculation easier, there is a handy tool from DeepBlue Embedded that I use frequently. See references. The timer is configured to use the internal clock as the clock source, then in the parameters, the trigger output is set to Update event. 
+
+\subsubsection{Setting up ADC and DMA}
+Now that we have the ADC trigger timer ready, we go on to configure the ADC peripheral. We make sure the temperature sense channel and VREFINT channel are enabled. Next, the sampling time is set to 144 cycles. My ADC1 peripheral timer bus is APB2, as confirmed in the datasheet. Referring to the clock configuration above, at a frequency of 6.25MHz, a sampling time of 144 cycles produces 23.04us, which is way above the minimum 17us ADC temperature sample time. So this is good to go. 
+
+The ADC is configured to capture temperature data using DMA(Direct Memory Access). ADC DMA is configured to operate in circular mode, with a data width of half-word. The reason for using DMA is to bypass the CPU core so we do not waste clock cycles to temperature conversion. The converted temperature is directly transferred from peripheral to the memory. These setings are shown below:
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{images/adc_settings.png}
+    \caption{ADC DMA settings}
+    \label{fig:placeholder}
+\end{figure}
+
+\subsubsection{Calculating the actual temperature}
+The actual temperature of the device is calculated using the formula below:
+
+\[
+\text{Temperature } (\si{\celsius}) = [\frac{V_{25} - V_{sense}}{Avg Slope} ] + 25
+\]
+
+Here, $$V_{25}$$ is the voltage of the sensor's output at $$\SI{25}{\celsius}$$. This value can be found on the "electrical specifications " page of the datasheet, as shown below.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{images/temp_electrical.png}
+    \caption{Temperature sensor electrical characteristics}
+    \label{fig:placeholder}
+\end{figure}
+
+The average slope is also provided above.
+
+For STM32F407VGT6, the internal reference voltage is given as follows:
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{images/vref_int_characteristics.png}
+    \caption{VREFINT characteristics from datasheet}
+    \label{fig:placeholder}
+\end{figure}
+
+Since we now have the ADC settings up and timer settings OK, we go ahead and write the code for sampling the ADC. The code is shown below:
+
+\begin{lstlisting}[language=C, caption=Temperature Calculation code]
+
+/* USER CODE BEGIN PD */
+
+/* internal board temperature defines */
+#define AVG_SLOPE   (2.5F)
+#define V_AT_25C	(0.76F)
+#define V_REF_INT   (1.21F)
+
+uint8_t update_event = 0;
+uint16_t AD_RES[2];
+float core_temperature;
+float v_sense;
+float v_ref;
+char tx_buffer[30];
+
+/* USER CODE END PD */
+
+...
+
+/* core temperature measurement */
+HAL_TIM_Base_Start(&htim3);						/* start timer 3 */
+HAL_ADC_Start_DMA(&hadc1, (uint32_t*)AD_RES, 2); /* start ADC conversion */
+
+  ...
+
+/**
+ * @brief Called on ADC conversion complete
+ */
+void HAL_ADC_ConvCpltCallback(ADC_HandleTypeDef *hadc)
+{
+  if(hadc->Instance == ADC1) {
+	  HAL_GPIO_TogglePin(D2_LED_GPIO_Port, D2_LED_Pin);
+	  update_event = 1;					/* update global event */
+  }
+}
+...
+/**
+ * @brief Get the core temperature for IC
+ * @return float core_temperature
+ */
+float get_core_temperature(void){
+	if(update_event) {
+		v_ref = (float) ((V_REF_INT * 4095) / AD_RES[0]);
+		v_sense = (float) (AD_RES[1] * v_ref) / 4095.0;
+		core_temperature = (((V_AT_25C - v_sense) * 1000.0) / AVG_SLOPE) + 25.0;
+		return core_temperature;
+	}
+
+}
+\end{lstlisting}
+
+We begin by setting up a few defines to store the calculated temperature, as well as to use in the temperature calculation formula. Then, we start the timer and start ADCDMA using adc1. Since we are using continous conversion, once the ADC is done converting a reading, the \texttt{HAL\_ADC\_ConvCpltCallback(ADCHandleTypeDef *hadc )} is called, a function which is given as a \texttt{\_\_weak} function in the adc driver header file meaning we can re-implement it. Here we check which ADC called the complete function, and set \texttt{update\_event} to 1. 
+
+In the \texttt{get\_core\_temperature()} function, we use the temperature calculation formula above and return the core temperature value as a float. 
+
+The code listing below will show you how core temperature function is called from main RTOS task for payload system:
+
+
+\begin{lstlisting}[language=C, caption=Temperature code caller task]
+
+
+/**
+ * @brief Task to collect pay-load statistics
+ */
+void get_payload_statistics_task(void const* argument) {
+
+	for(;;) {
+        ...
+
+		/* get board temperature */
+		float core_temp = get_core_temperature();
+
+		char m[30];
+		sprintf(m, "Core temp: %.2f\r\n", core_temp);
+		HAL_UART_Transmit(&huart2, (uint8_t*)m, strlen(m), 100);
+		update_event = 0;
+
+		vTaskDelay(pdMS_TO_TICKS(5));
+	}
+}
+
+\end{lstlisting}
+
+The read value is displayed on serial terminal as seen below:
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{images/core_temperature_serial_output.png}
+    \caption{Core Temperature Serial Output}
+    \label{fig:placeholder}
+\end{figure}
+
+With this value, we are able to monitor the core temperature of payload CPU and register any major spikes in the die temperature, which can adversely affect our payload.
+
+
+
+\subsubsection{Payload state task creation}
+So how do we monitor some specific details or information about the payload FreeRTOS operation? We need to have a way of knowing the free heap memory, maybe the minimum ever heap memory, number of reset loops and reasons etc. To do this, a separate task to record this information is used. In summary, the following data are logged:
+\begin{enumerate}
+\item Free heap memory
+\item Minimum ever heap memory 
+\item Total heap size 
+\item Task stack high water mark 
+\item stack size per task 
+\item Number of tasks 
+\item Number of queues
+\item Semaphore/Mutex count 
+\end{enumerate}
+
+These memory parameters are relevant to make sure we always have a snapshot of our system memory usage behavior. The task code below shows how this is done for this system, as you may have seen in the preceding subsystems, this is no different:
+
+
+\subsection{Basic Imaging Concepts}
+To understand the next section, I will introduce a few imaging concepts used in imaging, but won't go into details. Some of the most fundamental concepts revolve around color depth, resolution, pixels, and scanning techniques. 
+\begin{enumerate}
+\item Pixels: A pixel is a point in an image representing the color of an image(for colored images) or a gray scale for black and white photos. A pixel represents the smallest controllable element of a picture 
+
+\item Resolution: Defines how much detail can be fit into a picture. The more the number of pixels in a picture, the higher the resolution. For instance, a 1280x720 resolution means the image contains 1280 pixels wide and 720 pixels high, giving a total of 921600 pixels(0.92Mp). 
+
+\item Color depth: Indicates the number if bits used to indicate the color of a pixel. It can also be defines as bits per pixel.
+
+\item Frame rate: This applies to video. It represents the number of frames (images) transferred each second, expressed in Frames per Second (FPS)\cite{st_dcmi}
+
+\item Scanning techniques: This basically defines how an image is displayed on the screen. There are generally 2 ways: \
+\begin{enumerate}
+    \item Progressive scanning - In this method, the first line is drawn, then the second, and finally the third, all the way to the last
+    \item Interlaced scanning - Each frame is divided into two fields (odd and even lines), which are displayed alternately
+\end{enumerate}
+
+\end{enumerate}
+
+\subsection{Camera module}
+A camera is an optical device that captures light from scene and converts it into an image for storage, processing or display. A camera consists of the following fundamental parts:
+
+\begin{enumerate}
+    \item Image sensor - This is just an analog device used to convert light signals into electronic signals. These electronic signals are used to construct the digital image. Camera modules can use 2 types of image sensors: 
+    \begin{enumerate}
+        \item CCD(charge coupled device) - in a CCD, each pixel generates an electrical charge proportional to the light intensity, then these charges are shifted sequentially(coupled) from one pixel to the next across the sensor, where they reach an output amplifier, converted to a voltage then digitized. They basically share a single output point.
+        \item CMOS(Complementary metal-oxide semiconductor) - in a CMOS, each pixel generates charge proportional to light intensity, but each pixel has its own transistor circuitry for amplification and switching, and instead of coupling from one pixel to the next, each pixel can be addressed individually. 
+        The camera we are going to use employs a CMOS image sensor.
+    \end{enumerate}
+    
+    \item Lens - Allows the reproduction of the real image captures rigorously on the image sensor, and the type of lens affects the image quality considerably.
+
+    \item Printed Circuit Board - Contains the elements necessary to protect the image sensor, as well as supporting all the other parts of the camera module.\cite{st_dcmi}
+
+    \item Camera Module Interconnect - Interconnect allows the camera module to interface to an embedded system, allowing it to send and receive signals. The following are the signals transferred between a camera and an embedded system:\cite{st_dcmi}
+
+    \begin{enumerate}
+        \item Control signals -
+        \item Image data signals 
+        \item Power supply signals 
+        \item Camera configuration signals 
+    \end{enumerate}
+\end{enumerate}
+
+The camera interfaces are divided into two types: 
+\begin{enumerate}
+    \item Parallel interface
+    \item Serial interface
+\end{enumerate}
+
+\subsection{Parallel Camera interconnect}
+The figure below represents the parallel interconnection of a camera module:
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{images/camera-module.png}
+    \caption{Camera Module Interconnection to MCU}
+    \label{fig:placeholder}
+\end{figure}
+
+
+The signals depicted above are described as follows:
+
+\begin{enumerate}
+    \item Control signals - They are used for clock generation and data transfer synchronization. The camera clock must be provided according to the camera specification. The camera also provides two data synchronization signals: HSYNC(horizontal synchronization) and VSYNC(vertical synchronization)
+
+    \item Image data signals - These are parallel bits where each bit represents an image data. The width represents the number of bits to be transferred at each pixel clock. This number depends on the parallel interface of the camera module and on the embedded system interface \cite{st_dcmi}.
+
+    \item Power supply signals - Supplies the operating voltage of the camera module.
+
+    \item Configuration signals - These are used to configure the appropriate features such as resolution, format and frame rate, contrast, brightness, and, in some cases, type of interface selection. 
+
+    
+\end{enumerate}
+
+\subsection{The OV7670 Camera Module}
+This section will describe the camera module used as the payload in this amateur cubesat. The OV7670 image sensor is a low voltage CMOS device that provides full functionality of a single-ship VGA camera and an image processor in a small footprint package. This module provides full-frame, sub-sampled or windowed 8-bit images in a wide range of formats, controlled through the Serial Camera Control Bus Interface (SCCB). \cite{ov7670}. This means that this module can provide full resolution image(640x480) (full-frame), sub-sampled (samples specific pixels) therefore producing an image with less resolution, for example QVGA(320x240), or tracks a specific area of the screen(windowed). We will see more details in the configuration section. 
+
+OV7670 has an image array capable of operating at 30 FPS (frames per second) in VGA mode with complete use control over image quality, formatting and output data transfer.
+
+All onboard processing functions, including exposure gamma control, gamma, white balance, color saturation, hue control and more, are programmable through the SCCB interface.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{images/camera-ov7670.jpg}
+    \caption{OV7670 Camera Module}
+    \label{fig:placeholder}
+\end{figure}
+
+The following are the specifications of this camera module:
+\begin{table}[H]
+\centering
+\caption{OV7670 module key specifications}\cite{ov7670}
+\begin{tabular}{cc}
+\toprule
+Item & Description \\
+\midrule
+Active array size & 640 x 480 \\
+Power supply & 2.45V to 3.0V \\
+Power requirements & 60mW typical, < 20uA \\
+Temperature range & -30 to 70  \\
+Stable image & 0 to 50 \\
+Output format & YUV/YCbCr 4:2:2, RGB565/555/444,GRB 4:2:2,Raw RGB Data \\
+Lens size & 1/6 Inch \\
+Chief Ray angle & 25 \\
+Maximum image transfer rate & 30fps for VGA \\
+Sensitivity & 1.3V/(Lux . sec) \\
+S/N Ratio & 46 dB \\
+Dynamic Range & 52 dB \\
+Scan Mode & Progressive \\
+Electronics Exposure & Up to 510:1 (for selected fps) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+With a VGA resolution, ability to control image settings, this camera module provides the required basic functionality necessary to capture satellite images. Further details about this module can be found here: \cite{ov7670}. The next section will describe how this camera is interfaced to STM32 payload MCU.
+
+\subsection{Digital Camera Interface}
+Digital Camera Interface (DCMI) is a synchronous parallel data bus, which is used for an easy integration and easy adaptation to 8-, 10-, 12-, and 14-bit CMOS camera modules, a supports a multitude of data formats. \cite{st_dcmi}
+
+
+\subsection{Payload Data Handling}
+\subsection{Payload Fault Isolation}
+
+\section{System Data Flow}
+\subsection{Data Flow Architecture Overview}
+\subsection{Sensor to OBC Data Path}
+\subsection{OBC to Storage Data Path}
+\subsection{OBC to Radio Data Path}
+\subsection{Command Processing Flow}
+\subsection{ADCS Data Loop}
+\subsection{Power Monitoring Feedback Loop}
+\subsection{Mode Transition Data Dependencies}
+\subsection{Telemetry Generation Pipeline}
+\subsection{Fault Event Logging Flow}
+\subsection{Ground Command Execution Flow}
+\subsection{Inter-Subsystem Communication Matrix}
+
+\chapter{Firmware Design}
+\section{System Software Architecture}
+\subsection{Software Design Philosophy}
+\subsection{Layered Architecture Overview}
+\subsection{Module Dependency Diagram}
+\subsection{Coding Standards and Conventions}
+\subsection{Static vs Dynamic Allocation Policy}
+\subsection{RTOS vs Bare Metal Justification}
+\subsubsection{Determinism Requirements}
+\subsubsection{Task Concurrency Requirements}
+\subsubsection{Memory Overhead Analysis}
+\subsubsection{Scheduling Strategy}
+\subsubsection{Worst-Case Execution Time Considerations}
+\subsubsection{Power Consumption Trade-offs}
+\subsubsection{Final Architectural Selection}
+\subsection{Task Breakdown}
+\subsection{Inter-task Communication}
+\subsubsection{Message Queues}
+\subsubsection{Event Flags}
+\subsubsection{Mutexes and Semaphores}
+\subsubsection{Shared Memory Regions}
+\subsubsection{Data Ownership Model}
+\subsubsection{Deadlock Prevention Strategy}
+\subsubsection{Priority Inversion Mitigation}
+\subsection{Memory Map}
+\subsubsection{Flash Memory Layout}
+\paragraph{Bootloader Region}
+\paragraph{Application Region}
+\paragraph{Configuration Storage}
+\paragraph{Persistent Logs}
+\subsubsection{SRAM Allocation}
+\paragraph{Stack Allocation per Task}
+\paragraph{Heap Allocation Policy}
+\paragraph{DMA Buffers}
+\paragraph{Telemetry Buffers}
+\subsubsection{External Memory Mapping}
+\subsubsection{Memory Protection Strategy}
+\subsubsection{Stack Overflow Detection}
+\subsubsection{Memory Integrity Checks}
+\subsection{Interrupt Architecture}
+\subsubsection{Interrupt Priority Scheme}
+\subsubsection{ISR Design Guidelines}
+\subsubsection{Deferred Interrupt Handling}
+\subsubsection{DMA Interrupt Handling}
+\subsubsection{Nested Interrupt Considerations}
+\subsubsection{Interrupt Latency Analysis}
+\subsubsection{Critical Section Management}
+\subsection{Time Management}
+\subsubsection{System Tick Configuration}
+\subsubsection{High-Resolution Timing}
+\subsubsection{RTC Integration}
+\subsubsection{Time Synchronization Strategy}
+\subsubsection{Timestamping Policy}
+\subsection{Fault Detection Hooks}
+\subsubsection{Watchdog Integration}
+\subsubsection{Heartbeat Monitoring}
+\subsubsection{Exception Handling}
+\subsubsection{Reset Cause Logging}
+\subsubsection{Safe Mode Trigger Conditions}
+
+\subsection{Boot and Initialization Sequence}
+\subsubsection{Hardware Initialization Order}
+\subsubsection{Peripheral Self-Test}
+\subsubsection{Configuration Validation}
+\subsubsection{Subsystem Health Check}
+\subsubsection{Mode Selection Logic}
+
+\section{Communication and Data Handling}
+\subsection{Communication Software Architecture}
+\subsection{Radio Driver Implementation}
+\subsection{Packet Framing Layer}
+\subsection{CRC and Error Detection}
+\subsection{Sequence Number Management}
+\subsection{Telemetry Encoding Strategy}
+\subsection{Command Parsing Engine}
+\subsection{Command Authorization Framework}
+\subsection{Uplink Timeout Handling}
+\subsection{Downlink Scheduling Algorithm}
+\subsection{Adaptive Data Rate Logic}
+\subsection{Communication State Machine}
+\subsection{Data Compression Strategy}
+\subsection{Persistent Telemetry Logging}
+\subsection{Communication Fault Recovery}
+
+\section{Electrical Power Supply}
+\subsection{EPS Monitoring Task}
+\subsection{ADC Sampling Strategy}
+\subsection{Voltage Threshold Detection}
+\subsection{Battery State Estimation}
+\subsection{Charge/Discharge State Machine}
+\subsection{Load Shedding Logic}
+\subsection{Power Mode Transitions}
+\subsection{Low Power Mode Entry and Exit}
+\subsection{Solar Input Monitoring}
+\subsection{Power Fault Detection}
+\subsection{EPS Telemetry Packaging}
+
+\section{Attitude Determination and Control Unit}
+\subsection{ADCS Software Architecture}
+\subsection{Sensor Driver Integration}
+\subsection{Sensor Sampling Rates}
+\subsection{Calibration Parameter Storage}
+\subsection{Sensor Data Filtering Pipeline}
+\subsection{Attitude Estimation Algorithm Implementation}
+\subsection{Quaternion Math Library}
+\subsection{Control Law Implementation}
+\subsection{Magnetorquer Driver Control}
+\subsection{Actuator Saturation Handling}
+\subsection{Detumbling Algorithm Task}
+\subsection{ADCS Mode Switching}
+\subsection{ADCS Fault Detection}
+
+\section{Onboard computer}
+\subsection{Hardware Abstraction Layer}
+\subsection{Peripheral Driver Model}
+\subsection{SPI Bus Arbitration}
+\subsection{I2C Bus Recovery Strategy}
+\subsection{UART DMA Handling}
+\subsection{DMA Channel Allocation}
+\subsection{Internal Health Monitoring}
+\subsection{Performance Monitoring Counters}
+\subsection{System Logging Framework}
+\subsection{Configuration Management Framework}
+\subsection{Code Perfomance Profiling}
+
+\section{Data Filtering}
+\subsection{Sensor Noise Characterization}
+\subsection{Digital Filter Selection}
+\subsubsection{Moving Average Filter}
+\subsubsection{Low-Pass IIR Filter}
+\subsubsection{Complementary Filter}
+\subsubsection{Kalman Filter (Optional)}
+\subsection{Bias Estimation}
+\subsection{Outlier Rejection Strategy}
+\subsection{Sensor Fusion Pipeline}
+\subsection{Numerical Stability Considerations}
+\subsection{Fixed-Point vs Floating-Point Trade-offs}
+\subsection{Filter Performance Validation}
+
+\section{Core Finite State Machine}
+\subsection{State Machine Architecture}
+\subsection{State Definitions}
+\subsubsection{Boot State}
+\subsubsection{Safe Mode}
+\subsubsection{Nominal Mode}
+\subsubsection{Communication Mode}
+\subsubsection{Payload Mode}
+\subsubsection{Low Power Mode}
+\subsubsection{Recovery Mode}
+\subsection{State Transition Conditions}
+\subsection{Priority of State Overrides}
+\subsection{Fault-Driven Transitions}
+\subsection{Power-Driven Transitions}
+\subsection{Communication-Driven Transitions}
+\subsection{State Persistence Strategy}
+\subsection{FSM Verification Strategy}
+\subsection{State Logging and Telemetry}
+
+\chapter{Communication Protocol Design}
+\section{Communication Architecture Overview}
+\subsection{Physical Layer}
+\subsection{Data Link Layer}
+\subsection{Network Layer}
+\subsection{Ground Segment Protocol}
+
+\section{Native LORA}
+\subsection{LoRa Configuration Parameters}
+\subsection{Spreading Factor Selection}
+\subsection{Bandwidth Selection}
+\subsection{Coding Rate Selection}
+\subsection{Transmit Power Strategy}
+\subsection{Adaptive Data Rate Strategy}
+\subsection{Doppler Tolerance Considerations}
+\subsection{LoRa Driver Architecture}
+\subsection{Interrupt Handling Strategy}
+\subsection{Transmission Scheduling}
+
+\section{Ground Segment Protocol}
+\subsection{Ground Packet Decoder}
+\subsection{Telemetry Database Mapping}
+\subsection{Command Uplink Interface}
+\subsection{Frame Logging and Replay}
+\subsection{Error Statistics Monitoring}
+
+\chapter{Fault Detection, Isolation and Recovery}
+\section{FDIR architecture}
+\section{Watchdog Architecture}
+\section{Brownout Detection}
+\section{Power Rail Monitoring}
+\section{Communication Timeout Recovery}
+\section{Sensor Sanity Checking}
+\section{Automatic Reboot Logic}
+\section{Redundant State Storage}
+\section{System State Storage and Recovery}
+
+\chapter{Structure Design}
+
+\chapter{Thermal Design}
+
+\chapter{Integration and Testing}
+\section{Testing and Debug Instrumentation (Firmware-Level)}
+\subsection{Debug UART Interface}
+\subsection{Built-In Self-Test Routines}
+\subsection{Fault Injection Hooks}
+\subsection{Compile-Time Debug Flags}
+\subsection{Telemetry Simulation Mode}
+
+\chapter{Ground Station Design}
+
+\chapter{Summary and Conclusion}
+\section{Known Issues}
+\section{Relevant Material}
+\section{Resources}
+
+\begin{thebibliography}{9}
+
+\bibitem{st_dcmi}
+STMicroelectronics,
+\textit{Introduction to Digital Camera Interface (DCMI) for STM32 MCUs},
+Application Note AN5020, 2017.
+Available at: 
+\url{https://www.st.com/resource/en/application_note/an5020-introduction-to-digital-camera-interface-dcmi-for-stm32-mcus-stmicroelectronics.pdf}
+
+\bibitem{ov7670}
+Massachusetts Institute of Technology,
+\textit{OV7670/OV7611 CMOS VGA (640x480) Camera Sensor Advanced Information Preliminary Datasheet},
+Advanced Information Preliminary Datasheet, 2006.
+Available at: 
+\url{https://web.mit.edu/6.111/www/f2016/tools/OV7670_2006.pdf}
+
+
+\end{thebibliography}
+
+
+\end{document}
