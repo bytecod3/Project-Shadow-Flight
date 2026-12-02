@@ -1,0 +1,20 @@
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Internal temperature sensor ADC channel}}{10}{figure.3.1}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Internal temperature sensor ADC channel configuration}}{11}{figure.3.2}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces STM32F407VGT6 clock configuration}}{12}{figure.3.3}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces ADC DMA settings}}{13}{figure.3.4}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces Temperature sensor electrical characteristics}}{13}{figure.3.5}%
+\contentsline {figure}{\numberline {3.6}{\ignorespaces VREFINT characteristics from datasheet}}{14}{figure.3.6}%
+\contentsline {figure}{\numberline {3.7}{\ignorespaces Core Temperature Serial Output}}{16}{figure.3.7}%
+\contentsline {figure}{\numberline {3.8}{\ignorespaces Camera Module Interconnection to MCU}}{19}{figure.3.8}%
+\contentsline {figure}{\numberline {3.9}{\ignorespaces OV7670 Camera Module}}{21}{figure.3.9}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
