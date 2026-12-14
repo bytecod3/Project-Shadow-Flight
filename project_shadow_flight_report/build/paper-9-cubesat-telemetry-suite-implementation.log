@@ -1,0 +1,1514 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=latex 2026.12.1)  3 DEC 2026 06:56
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**paper-9-cubesat-telemetry-suite-implementation.tex
+(./paper-9-cubesat-telemetry-suite-implementation.tex
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-11-16>
+(c:/texlive/2026/texmf-dist/tex/latex/ieeetran/IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+\@IEEEtrantmpdimenA=\dimen150
+\@IEEEtrantmpdimenB=\dimen151
+\@IEEEtrantmpdimenC=\dimen152
+\@IEEEtrantmpcountA=\count276
+\@IEEEtrantmpcountB=\count277
+\@IEEEtrantmpcountC=\count278
+\@IEEEtrantmptoksA=\toks17
+LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 5
+03.
+(c:/texlive/2026/texmf-dist/tex/latex/psnfss/ot1ptm.fd
+File: ot1ptm.fd 2001/06/04 font definitions for OT1/ptm.
+)
+-- Using 8.5in x 11in (letter) paper.
+-- Using DVI output.
+\@IEEEnormalsizeunitybaselineskip=\dimen153
+-- This is a 10 point document.
+LaTeX Encoding Info:    Redeclaring text command \textunderscore (encoding ?) o
+n input line 937.
+\CLASSINFOnormalsizebaselineskip=\dimen154
+\CLASSINFOnormalsizeunitybaselineskip=\dimen155
+\IEEEnormaljot=\dimen156
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <5> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <5> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <7> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <8> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <8> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <9> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <9> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <10> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <11> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <11> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <12> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <12> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <17> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <17> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <20> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <20> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <24> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <24> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+\IEEEquantizedlength=\dimen157
+\IEEEquantizedlengthdiff=\dimen158
+\IEEEquantizedtextheightdiff=\dimen159
+\IEEEilabelindentA=\dimen160
+\IEEEilabelindentB=\dimen161
+\IEEEilabelindent=\dimen162
+\IEEEelabelindent=\dimen163
+\IEEEdlabelindent=\dimen164
+\IEEElabelindent=\dimen165
+\IEEEiednormlabelsep=\dimen166
+\IEEEiedmathlabelsep=\dimen167
+\IEEEiedtopsep=\skip49
+\c@section=\count279
+\c@subsection=\count280
+\c@subsubsection=\count281
+\c@paragraph=\count282
+\c@IEEEsubequation=\count283
+\abovecaptionskip=\skip50
+\belowcaptionskip=\skip51
+\c@figure=\count284
+\c@table=\count285
+\@IEEEeqnnumcols=\count286
+\@IEEEeqncolcnt=\count287
+\@IEEEsubeqnnumrollback=\count288
+\@IEEEquantizeheightA=\dimen168
+\@IEEEquantizeheightB=\dimen169
+\@IEEEquantizeheightC=\dimen170
+\@IEEEquantizeprevdepth=\dimen171
+\@IEEEquantizemultiple=\count289
+\@IEEEquantizeboxA=\box53
+\@IEEEtmpitemindent=\dimen172
+\IEEEPARstartletwidth=\dimen173
+\c@IEEEbiography=\count290
+\@IEEEtranrubishbin=\box54
+) (c:/texlive/2026/texmf-dist/tex/latex/graphics/color.sty
+Package: color 2026-05-17 v1.3f Standard LaTeX Color (DPC)
+
+(c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package color Info: Driver file: dvips.def on input line 149.
+
+(c:/texlive/2026/texmf-dist/tex/latex/graphics-def/dvips.def
+File: dvips.def 2025/01/21 v3.2a Graphics/color driver for dvips
+)
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/dvipsnam.def
+File: dvipsnam.def 2026-06-26 v3.0m Driver-dependent file (DPC,SPQR)
+)
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(c:/texlive/2026/texmf-dist/tex/latex/tools/array.sty
+Package: array 2026/06/26 v2.7b Tabular extension package (FMi)
+\col@sep=\dimen174
+\ar@mcellbox=\box55
+\extrarowheight=\dimen175
+\NC@list=\toks18
+\extratabsurround=\skip52
+\backup@length=\skip53
+\ar@cellbox=\box56
+)
+(c:/texlive/2026/texmf-dist/tex/latex/amscls/amsthm.sty
+Package: amsthm 2020/05/29 v2.20.6
+\thm@style=\toks19
+\thm@bodyfont=\toks20
+\thm@headfont=\toks21
+\thm@notefont=\toks22
+\thm@headpunct=\toks23
+\thm@preskip=\skip54
+\thm@postskip=\skip55
+\thm@headsep=\skip56
+\dth@everypar=\toks24
+)
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2026-06-26 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2026-06-01 v1.15 key=value parser (DPC)
+\KV@toks@=\toks25
+)
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: dvips.def on input line 106.
+)
+\Gin@req@height=\dimen176
+\Gin@req@width=\dimen177
+)
+! Undefined control sequence.
+l.6 \jvol
+         {XX}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.6 \jvol{X
+           X}
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+! Undefined control sequence.
+l.7 \jnum
+         {XX}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.8 \jmonth
+           {XXXXX}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.9 \paper
+          {1234567}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.10 \pubyear
+             {2022}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.11 \doiinfo
+             {TAES.2022.Doi Number}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+\c@theorem=\count291
+\c@lemma=\count292
+(c:/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-dvips.def
+File: l3backend-dvips.def 2026-11-16 L3 backend support: dvips
+\l__pdfannot_backend_content_box=\box57
+\l__pdfannot_backend_model_box=\box58
+\g__pdfannot_backend_int=\count293
+\g__pdfannot_backend_link_int=\count294
+\g__pdfannot_backend_link_sf_int=\count295
+)
+No file paper-9-cubesat-telemetry-suite-implementation.aux.
+\openout1 = `paper-9-cubesat-telemetry-suite-implementation.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 20.
+LaTeX Font Info:    ... okay on input line 20.
+-- Lines per column: 58 (exact).
+! Undefined control sequence.
+l.27 \member
+            {Fellow, IEEE}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.28 \affil
+           {National Institute of Standards and Technology, Boulder, CO, USA}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.31 \affil
+           {Colorado State University, Fort Collins, CO 80523, USA}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.34 \member
+            {Member, IEEE}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.35 \affil
+           {University of Colorado, Boulder, CO 80309, USA}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.40 \receiveddate
+                  {Manuscript received XXXXX 00, 0000; revised XXXXX 00, 000...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.45 \corresp
+             {The name of the corresponding author appears after the financi...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.47 \authoraddress
+                   {The next few paragraphs should contain the authors' curr...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.48 (e-mail: \href
+                   {mailto:author@boulder.nist.gov}{author@boulder.nist.gov}...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.48 ... Fort Collins, CO 80523 USA (e-mail: \href
+                                                  {mailto:author@lamar.colos...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.49 (e-mail: \href
+                   {mailto:author@nrim.go.jp}{author@nrim.go.jp}).}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Underfull \hbox (badness 1377) in paragraph at lines 47--50
+[]\OT1/ptm/m/n/10 The next few para-graphs should con-tain the au-thors'
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 47--50
+\OT1/ptm/m/n/10 mailto:author@boulder.nist.govauthor@boulder.nist.gov).
+ []
+
+
+Overfull \hbox (6.10689pt too wide) in paragraph at lines 47--50
+\OT1/ptm/m/n/10 mailto:author@lamar.colostate.eduauthor@lamar.colostate.edu).
+ []
+
+
+Underfull \hbox (badness 7308) in paragraph at lines 47--50
+\OT1/ptm/m/n/10 Third C. Au-thor is with the Elec-tri-cal En-gi-neer-ing
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 47--50
+\OT1/ptm/m/n/10 De-part-ment, Uni-ver-sity of Col-orado, Boul-der, CO
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 47--50
+\OT1/ptm/m/n/10 80309 USA, on leave from the Na-tional Re-search
+ []
+
+
+Underfull \hbox (badness 2735) in paragraph at lines 47--50
+\OT1/ptm/m/n/10 In-sti-tute for Met-als, Tsukuba 305-0047, Japan (e-mail:
+ []
+
+! Undefined control sequence.
+l.51 \editor
+            {Mentions of supplemental materials and animal/human rights stat...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.52 \supplementary
+                   {Color versions of one or more of the figures in this art...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.52 ...this article are available online at \href
+                                                  {http://ieeexplore.ieee.or...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+[1
+
+
+]
+! Undefined control sequence.
+l.62 ...ted keywords, send a blank e-mail to \href
+                                                  {mailto:keywords@ieee.org}...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.62 ...eee.org}{keywords@ieee.org} or visit \href
+                                                  {http://www.ieee.org/organ...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.62 ...izations/pubs/ani\_prod/keywrd98.txt}{\url
+                                                  {http://www.ieee.org/organ...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 62--63
+[]\OT1/ptm/b/it/9 Index Terms\OT1/ptm/b/n/9 ---Enter key-words or phrases in
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 62--63
+\OT1/ptm/b/n/9 al-pha-bet-i-cal or-der, sep-a-rated by com-mas. For a
+ []
+
+
+Underfull \hbox (badness 8038) in paragraph at lines 62--63
+\OT1/ptm/b/n/9 list of sug-gested key-words, send a blank e-mail to
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 62--63
+\OT1/ptm/b/n/9 mailto:keywords@ieee.orgkeywords@ieee.org or visit
+ []
+
+
+Overfull \hbox (229.38672pt too wide) in paragraph at lines 62--63
+\OT1/ptm/b/n/9 http://www.ieee.org/organizations/pubs/ani[]prod/keywrd98.txthtt
+p://www.ieee.org/organizations/pubs/ani[]prod/keywrd98.txt
+ []
+
+! Undefined control sequence.
+l.66 ... can also use the Overleaf editor at \href
+                                                  {https://www.overleaf.com/...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Underfull \hbox (badness 1484) in paragraph at lines 66--67
+\OT1/ptm/m/n/10 to the Mi-crosoft \OT1/ptm/m/it/10 Word \OT1/ptm/m/n/10 ver-sio
+n if you would pre-fer to
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 66--67
+\OT1/ptm/m/n/10 ed-i-tor at https://www.overleaf.com/blog/278-how-to-use-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 66--67
+\OT1/ptm/m/n/10 overleaf-with-ieee-collabratec-your-quick-guide-to-getting-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 66--67
+\OT1/ptm/m/n/10 started#.Vp6tpPkrKM9https://www.overleaf.com/blog/278-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 66--67
+\OT1/ptm/m/n/10 how-to-use-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 66--67
+\OT1/ptm/m/n/10 overleaf-with-ieee-collabratec-your-quick-guide-to-getting-
+ []
+
+! Undefined control sequence.
+l.71 \href
+          {https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journ...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 74.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <5> on input line 74.
+
+Underfull \hbox (badness 10000) in paragraph at lines 70--74
+\OT1/ptm/m/n/10 at https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 70--74
+\OT1/ptm/m/n/10 journal-article/create-the-text-of-your-article/ieee-editorial-
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 70--74
+\OT1/ptm/m/n/10 style-manual/https://journals.ieeeauthorcenter.ieee.org/create-
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 70--74
+\OT1/ptm/m/n/10 your-ieee-journal-article/create-the-text-of-your-article/
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 87--88
+\OT1/ptm/m/n/10 https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 87--88
+\OT1/ptm/m/n/10 journal-article/create-the-text-of-your-article/structure-your-
+
+ []
+
+[2
+
+]
+
+LaTeX Warning: File `fig1.png' not found on input line 102.
+
+
+! LaTeX Error: File `fig1.png' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.102 ...\includegraphics[width=18.5pc]{fig1.png}}
+                                                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Cannot determine size of graphic in fig1.png (no BoundingBox).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.102 ...\includegraphics[width=18.5pc]{fig1.png}}
+                                                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+File: fig1.png Graphic file (type eps)
+<fig1.png>
+! Undefined control sequence.
+l.112 ... plugin, which can be obtained from \href
+                                                  {https://store.wiris.com/e...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.112 ...he {\it IEEE Editing Math Guide} at \href
+                                                  {http://journals.ieeeautho...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.114 ...torial for Microsoft Word Users} at \href
+                                                  {http://journals.ieeeautho...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.115 \url
+          {http://journals.ieeeauthorcenter.ieee.org/wp-content/uploads/site...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--116
+[]\OT1/ptm/m/n/10 Use ei-ther the Mi-crosoft Equa-tion Ed-i-tor or the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--116
+\OT1/ptm/m/n/10 MathType plu-gin, which can be ob-tained from
+ []
+
+
+Overfull \hbox (192.21405pt too wide) in paragraph at lines 112--116
+\OT1/ptm/m/n/10 https://store.wiris.com/en/products/mathtype/downloadhttps://st
+ore.wiris.com/en/products/mathtype/download.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--116
+\OT1/ptm/m/n/10 For help with for-mat-ting and plac-ing equa-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--116
+\OT1/ptm/m/n/10 tions, re-fer to the \OT1/ptm/m/it/10 IEEE Edit-ing Math Guide
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--116
+\OT1/ptm/m/n/10 at http://journals.ieeeauthorcenter.ieee.org/wp-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--116
+\OT1/ptm/m/n/10 content/uploads/sites/7/Editing-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--116
+\OT1/ptm/m/n/10 Mathematics.pdfhttp://journals.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--116
+\OT1/ptm/m/n/10 ieeeauthorcenter.ieee.org/wp-content/uploads/sites/7/
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--116
+\OT1/ptm/m/n/10 Editing-Mathematics.pdf and the \OT1/ptm/m/it/10 IEEE
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--116
+\OT1/ptm/m/it/10 MathType Tu-to-rial for Mi-crosoft Word Users
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--116
+\OT1/ptm/m/n/10 at http://journals.ieeeauthorcenter.ieee.org/wp-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--116
+\OT1/ptm/m/n/10 content/uploads/sites/7/IEEE-Math-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--116
+\OT1/ptm/m/n/10 Typesetting-Guide-for-MS-Word-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--116
+\OT1/ptm/m/n/10 Users.pdfhttp://journals.ieeeauthorcenter.ieee.org/wp-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--116
+\OT1/ptm/m/n/10 content/uploads/sites/7/IEEE-Math-Typesetting-Guide-for-
+ []
+
+! Undefined control sequence.
+l.129 \tablefont
+                
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 130.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 130.
+
+LaTeX Warning: File `figtbl1.png' not found on input line 132.
+
+
+! LaTeX Error: File `figtbl1.png' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.132 ...cludegraphics[width=18.5pc]{figtbl1.png}}
+                                                  \\
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: Cannot determine size of graphic in figtbl1.png (no BoundingBox)
+.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.132 ...cludegraphics[width=18.5pc]{figtbl1.png}}
+                                                  \\
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+File: figtbl1.png Graphic file (type eps)
+<figtbl1.png>
+Overfull \hbox (12.00002pt too wide) in alignment at lines 130--134
+[] 
+ []
+
+[3]
+Underfull \hbox (badness 1622) in paragraph at lines 182--183
+\OT1/ptm/m/n/10 (red/green/blue), and CMYK (cyan/magenta/yellow/black).
+ []
+
+
+Underfull \hbox (badness 2469) in paragraph at lines 184--185
+\OT1/ptm/m/n/10 color space. Grayscale im-ages should be sub-mit-ted in
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 225--226
+[]\OT1/ptm/b/n/10 Subfigure La-bels in Mul-ti-part Fig-ures and
+ []
+
+[4]
+Underfull \hbox (badness 2582) in paragraph at lines 261--262
+[]\OT1/ptm/m/n/10 Other than books, cap-i-tal-ize only the first word in
+ []
+
+
+Underfull \hbox (badness 3118) in paragraph at lines 261--262
+\OT1/ptm/m/n/10 an ar-ti-cle ti-tle, ex-cept for proper nouns and el-e-ment
+ []
+
+
+Underfull \hbox (badness 2980) in paragraph at lines 261--262
+\OT1/ptm/m/n/10 for for-mats and ex-am-ples of com-mon ref-er-ences. For
+ []
+
+
+Underfull \hbox (badness 2213) in paragraph at lines 261--262
+\OT1/ptm/m/n/10 a com-plete dis-cus-sion of ref-er-ences and their for-mats,
+ []
+
+
+Underfull \hbox (badness 3815) in paragraph at lines 261--262
+\OT1/ptm/m/n/10 see the \OT1/ptm/m/it/10 IEEE Ed-i-to-rial Style Man-ual for Au
+-thors \OT1/ptm/m/n/10 at
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 261--262
+\OT1/ptm/m/n/10 https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 261--262
+\OT1/ptm/m/n/10 journal-article/create-the-text-of-your-article/ieee-editorial-
+
+ []
+
+
+LaTeX Font Warning: Font shape `OT1/ptm/m/scit' undefined
+(Font)              using `OT1/ptm/m/sc' instead on input line 264.
+
+LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 2
+66.
+(c:/texlive/2026/texmf-dist/tex/latex/psnfss/ot1pcr.fd
+File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
+)
+! Undefined control sequence.
+l.266 ...exttt{IEEEtaes} is accompanied by \BibTeX
+                                                  {} style files which can b...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.267 ...ce compliant reference lists from \BibTeX
+                                                  {} database
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.268 files. To use \BibTeX
+                           {} one first has to run the source file through
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.269 \LaTeX{} then run \BibTeX
+                               {} and then rerun \LaTeX{} twice to get all
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.274 This declaration specifies to \BibTeX
+                                           {} that the style
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Underfull \hbox (badness 2229) in paragraph at lines 274--281
+\OT1/ptm/m/n/10 Elec-tronic Sys-tems (TAES) we rec-om-mend the use of
+ []
+
+! Undefined control sequence.
+l.286 \BibTeX
+             {} will be included in the document. The \texttt{bib-list} is a
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.287 comma separated list of \BibTeX
+                                     {} database files.
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+LaTeX Font Info:    Trying to load font information for OMS+ptm on input line 3
+02.
+(c:/texlive/2026/texmf-dist/tex/latex/psnfss/omsptm.fd
+File: omsptm.fd 
+)
+LaTeX Font Info:    Font shape `OMS/ptm/m/n' in size <10> not available
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 302.
+
+Underfull \hbox (badness 8000) in paragraph at lines 302--303
+[]\OT1/ptm/m/n/10 Number foot-notes sep-a-rately in su-per-scripts (In-sert
+ []
+
+[5]
+! Undefined control sequence.
+l.308 ...view site using the tools listed at \href
+                                                  {http://www.ieee.org/publi...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.308 ...ns/authors/authors\_submission.html}{\url
+                                                  {http://www.ieee.org/publi...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Underfull \hbox (badness 2376) in paragraph at lines 308--309
+\OT1/ptm/m/n/10 Manuscripts peer re-view site us-ing the tools listed at
+ []
+
+
+Overfull \hbox (469.11075pt too wide) in paragraph at lines 308--309
+\OT1/ptm/m/n/10 http://www.ieee.org/publications[]standards/publications/author
+s/authors[]submission.htmlhttp://www.ieee.org/publications[]standards/publicati
+ons/authors/authors[]submission.html
+ []
+
+! Undefined control sequence.
+l.310 ...olarOne Manuscripts, please contact \href
+                                                  {mailto:oprs-support@ieee....
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.322 ...perty Rights department web page at \href
+                                                  {https://www.ieee.org/publ...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.322 ....org/publications/rights/index.html}{\url
+                                                  {https://www.ieee.org/publ...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (159.93472pt too wide) in paragraph at lines 322--323
+\OT1/ptm/m/n/10 https://www.ieee.org/publications/rights/index.htmlhttps://www.
+ieee.org/publications/rights/index.html 
+ []
+
+! Undefined control sequence.
+l.327 at \href
+              {https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-jou...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.327 ...ing-ethics/guidelines-and-policies/}{\url
+                                                  {https://journals.ieeeauth...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 326--328
+[]\OT1/ptm/m/n/10 A full overview of IEEE pub-lish-ing
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 326--328
+\OT1/ptm/m/n/10 guide-lines and poli-cies can be found at
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 326--328
+\OT1/ptm/m/n/10 https://journals.ieeeauthorcenter.ieee.org/become-an-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 326--328
+\OT1/ptm/m/n/10 ieee-journal-author/publishing-ethics/guidelines-and-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 326--328
+\OT1/ptm/m/n/10 policies/https://journals.ieeeauthorcenter.ieee.org/become-an-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 326--328
+\OT1/ptm/m/n/10 ieee-journal-author/publishing-ethics/guidelines-and-policies/.
+
+ []
+
+
+Underfull \hbox (badness 2401) in paragraph at lines 326--328
+\OT1/ptm/m/n/10 and peer re-view poli-cies, post-publication poli-cies, and
+ []
+
+! Undefined control sequence.
+l.329 \bibsection
+                 *{REFERENCES}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.331 \bibsection
+                 *{\itshape Basic format for periodicals:}\vspace*{-12pt}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.336 ...xxx--xxx, Abbrev. Month, year, doi: \href
+                                                  {https://dx.doi.org/10.110...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Underfull \hbox (badness 3323) in paragraph at lines 334--337
+[]\OT1/ptm/m/n/8 J. K. Au-thor  Name of pa-per  \OT1/ptm/m/it/8 Ab-brev. Ti-tle
+ of Pe-ri-od-i-
+ []
+
+
+Underfull \hbox (badness 3168) in paragraph at lines 334--337
+\OT1/ptm/m/it/8 cal\OT1/ptm/m/n/8 , vol. x, no. x, pp. xxx--xxx, Ab-brev. Month
+, year, doi:
+ []
+
+! Undefined control sequence.
+l.339 \bibsection
+                 *{\itshape Periodicals using article numbers:}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.344 .... Month, year, Art. no. xxxxx, doi: \href
+                                                  {https://dx.doi.org/10.110...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Underfull \hbox (badness 3323) in paragraph at lines 342--345
+[]\OT1/ptm/m/n/8 J. K. Au-thor  Name of pa-per  \OT1/ptm/m/it/8 Ab-brev. Ti-tle
+ of Pe-ri-od-i-
+ []
+
+! Undefined control sequence.
+l.347 \bibsection
+                 *{\itshape Examples:}\vspace*{-12pt}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.352 ... no. 1, pp. 34--39, Jan. 1959, doi: \href
+                                                  {https://dx.doi.org/10.110...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 350--353
+[]\OT1/ptm/m/n/8 J. U. Dun-combe  In-frared navigation---Part I: An
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 350--353
+\OT1/ptm/m/n/8 as-sess-ment of fea-si-bil-ity  \OT1/ptm/m/it/8 IEEE Trans. Elec
+-tron De-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 350--353
+\OT1/ptm/m/it/8 vices\OT1/ptm/m/n/8 , vol. ED-11, no. 1, pp. 34--39, Jan. 1959,
+ doi:
+ []
+
+
+Overfull \hbox (14.40701pt too wide) in paragraph at lines 350--353
+\OT1/ptm/m/n/8 https://dx.doi.org/10.1109/TED.2016.262840210.1109/TED.2016.2628
+402. 
+ []
+
+! Undefined control sequence.
+l.359 doi:~\href
+                {https://dx.doi.org/10.1109/TTHZ.2016.2544142}{\url{10.1109/...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.359 ...x.doi.org/10.1109/TTHZ.2016.2544142}{\url
+                                                  {10.1109/TTHZ.2016.2544142}}.
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (38.4708pt too wide) in paragraph at lines 356--361
+\OT1/ptm/m/n/8 doi: https://dx.doi.org/10.1109/TTHZ.2016.254414210.1109/TTHZ.20
+16.2544142.
+ []
+
+! Undefined control sequence.
+l.366 .... Remote Sens.}, early access, doi:~\href
+                                                  {https://dx.doi.org/10.110...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.366 ...x.doi.org/10.1109/TGRS.2021.3072864}{\url
+                                                  {10.1109/TGRS.2021.3072864...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 364--367
+[]\OT1/ptm/m/n/8 D. Comite and N. Pierdicca  Decor-re-la-tion of the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 364--367
+\OT1/ptm/m/n/8 near-specular land scat-ter-ing in bistatic radar sys-tems
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 364--367
+\OT1/ptm/m/it/8 IEEE Trans. Geosci. Re-mote Sens.\OT1/ptm/m/n/8 , early ac-cess
+,
+ []
+
+
+Overfull \hbox (38.48663pt too wide) in paragraph at lines 364--367
+\OT1/ptm/m/n/8 doi: https://dx.doi.org/10.1109/TGRS.2021.307286410.1109/TGRS.20
+21.3072864.
+ []
+
+! Undefined control sequence.
+l.369 ... May 2021. {[}Online{]}. Available:~\href
+                                                  {https://ieeexplore.ieee.o...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.369 ...eeexplore.ieee.org/document/9153027}{\url
+                                                  {https://ieeexplore.ieee.o...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (82.70895pt too wide) in paragraph at lines 367--370
+\OT1/ptm/m/n/8 able: https://ieeexplore.ieee.org/document/9153027https://ieeexp
+lore.ieee.org/document/9153027 
+ []
+
+! Undefined control sequence.
+l.373 \bibsection
+                 *{\itshape Basic format for books:}\vspace*{-12pt}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.381 \bibsection
+                 *{\itshape Examples:}\vspace*{-12pt}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+[6]
+! Undefined control sequence.
+l.390 ... 28, 2010, {[}Online{]}. Available: \href
+                                                  {http://press-pubs.uchicag...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.390 ...//press-pubs.uchicago.edu/founders/}{\url
+                                                  {http://press-pubs.uchicag...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Underfull \hbox (badness 3965) in paragraph at lines 389--391
+[]\OT1/ptm/m/n/8 Philip B. Kur-land and Ralph Lerner, eds.  \OT1/ptm/m/it/8 The
+ Founders'
+ []
+
+
+Underfull \hbox (badness 3229) in paragraph at lines 389--391
+\OT1/ptm/m/n/8 Ac-cessed on: Feb. 28, 2010, [On-line]. Avail-able: http://press
+-
+ []
+
+! Undefined control sequence.
+l.393 \bibsection
+                 *{\itshape Basic format for handbooks:}\vspace*{-12pt}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.399 \bibsection
+                 *{\itshape Examples:}\vspace*{-12pt}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+<recently read> \href 
+                      
+l.409 ...tp://CRAN.R-project.org/package=raster}}}
+                                                  
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+<argument> ....R-project.org/package=raster}{\url 
+                                                  {http://CRAN.R-project.org...
+l.409 ...tp://CRAN.R-project.org/package=raster}}}
+                                                  
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 406--410
+[]\OT1/ptm/m/n/8 R. J. Hi-j-mans and J. van Et-ten  Raster: Ge-o-graphic
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 406--410
+\OT1/ptm/m/n/8 anal-y-sis and mod-el-ing with raster data  R Pack-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 406--410
+\OT1/ptm/m/n/8 age Ver-sion 2.0-12, Jan. 12, 2012. [On-line]. Avail-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 406--410
+\OT1/ptm/m/n/8 able: \OT1/ptm/m/it/8 http://CRAN.R-project.org/package=rasterht
+tp://CRAN.R-
+ []
+
+! Undefined control sequence.
+l.412 \bibsection
+                 *{\itshape Basic format for reports:}\vspace*{-12pt}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.420 \bibsection
+                 *{\itshape Example:}\vspace*{-12pt}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.428 \bibsection
+                 *{\itshape Basic format for conference proceedings:}\vspace...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.435 \bibsection
+                 *{\itshape Examples:}\vspace*{-12pt}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.445 ...l Meeting. {[}Online{]}. Available:~\href
+                                                  {http://home.process.com/I...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.445 .../home.process.com/Intranets/wp2.htp}{\url
+                                                  {http://home.process.com/I...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 444--446
+\OT1/ptm/m/n/8 tech-nolo-gies de-ployed be-hind the fire-wall for cor-po-rate
+ []
+
+
+Overfull \hbox (67.25253pt too wide) in paragraph at lines 444--446
+\OT1/ptm/m/n/8 able: http://home.process.com/Intranets/wp2.htphttp://home.proce
+ss.com/Intranets/wp2.htp 
+ []
+
+! Undefined control sequence.
+l.448 \bibsection
+                 *{\itshape Basic format for electronic documents (when avai...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.454 \bibsection
+                 *{\itshape Example:}\vspace*{-12pt}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.462 \bibsection
+                 *{\itshape Basic format for patents:}\vspace*{-12pt}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.469 \bibsection
+                 *{\itshape Example:}\vspace*{-12pt}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.477 \bibsection
+                 *{\itshape Basic format for theses (M.S.) and dissertations...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.487 \bibsection
+                 *{\itshape Examples:}\vspace*{-12pt}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.498 \bibsection
+                 *{\itshape Basic format for the most common types of unpubl...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.508 \bibsection
+                 *{\itshape Examples:}\vspace*{-12pt}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Underfull \hbox (badness 1874) in paragraph at lines 514--517
+[]\OT1/ptm/m/n/8 B. Smith  An ap-proach to graphs of lin-ear forms  2014,
+ []
+
+! Undefined control sequence.
+l.523 \bibsection
+                 *{\itshape Basic formats for standards:}\vspace*{-12pt}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.530 \bibsection
+                 *{\itshape Examples:}\vspace*{-12pt}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+[7] [8
+
+] (build/paper-9-cubesat-telemetry-suite-implementation.aux)
+ ***********
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-11-16>
+ ***********
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 2177 strings out of 466913
+ 39673 string characters out of 5406141
+ 478245 words of memory out of 5000000
+ 31721 multiletter control sequences out of 15000+600000
+ 653397 words of font info for 90 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 57i,9n,65p,1583b,347s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+Output written on build/paper-9-cubesat-telemetry-suite-implementation.dvi (8 p
+ages, 50384 bytes).
