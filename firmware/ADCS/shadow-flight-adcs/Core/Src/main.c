@@ -24,11 +24,14 @@
 /* USER CODE BEGIN Includes */
 #include "config.h"
 #include "temt6000.h"
+#include "ads1015.h"
 
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
 /* USER CODE BEGIN PTD */
+
+void initialise_sun_sensors(void);
 
 /* USER CODE END PTD */
 
@@ -95,6 +98,34 @@ void ADCS_monitor_tasks_task(void const* argument);
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
 
+void initialise_sun_sensors(void) {
+	#if ADCS_CONVERTERS_ENABLE
+		sun_sensors_adc_ic_arr[0] = (sun_sensor_t){p_sun1, ADS_CH0};
+		sun_sensors_adc_ic_arr[1] = (sun_sensor_t){p_sun2, ADS_CH1};
+		sun_sensors_adc_ic_arr[2] = (sun_sensor_t){p_sun3, ADS_CH2};
+		sun_sensors_adc_ic_arr[3] = (sun_sensor_t){p_sun4, ADS_CH3};
+		sun_sensors_adc_ic_arr[4] = (sun_sensor_t){p_sun5, ADS_CH0};
+		sun_sensors_adc_ic_arr[5] = (sun_sensor_t){p_sun6, ADS_CH1};
+	#else
+		sun_sensors_raw_adc_arr[0] = (sun_sensor_t){p_sun1, 4};
+		sun_sensors_raw_adc_arr[1] = (sun_sensor_t){p_sun2, 5};
+		sun_sensors_raw_adc_arr[2] = (sun_sensor_t){p_sun3, 6};
+		sun_sensors_raw_adc_arr[3] = (sun_sensor_t){p_sun4, 7};
+		sun_sensors_raw_adc_arr[4] = (sun_sensor_t){p_sun5, 8};
+		sun_sensors_raw_adc_arr[5] = (sun_sensor_t){p_sun6, 9};
+	#endif
+
+	/* initialise sun sensors */
+	for (uint8_t i = 0; i < NUM_SUN_SENSORS; i++) {
+		#if ADCS_CONVERTERS_ENABLE
+			TEMT6000_init(sun_sensors_adc_ic_arr[i].sensor, &hi2c1, sun_sensors_adc_ic_arr[i].channel);
+		#else
+			// NOTE: MAKE SURE ADC PERIPHERAL CHANNELS ARE ENABLED
+			TEMT6000_init(sun_sensors_raw_adc_arr[i].sensor, &hadc1, sun_sensors_raw_adc_arr[i]->adc_channel);
+		#endif
+	}
+}
+
 /* USER CODE END 0 */
 
 /**
@@ -131,8 +162,7 @@ int main(void)
   MX_USART6_UART_Init();
   /* USER CODE BEGIN 2 */
 
-  /* initialize sun sensors */
-
+  initialise_sun_sensors();
 
   /* USER CODE END 2 */
 
@@ -504,11 +534,6 @@ void ADCS_read_adxl(void const * argument)
  */
 void ADCS_read_sun_sensors(void const * argument)
 {
-
-
-  /* init sun sensors */
-  TEMT6000_init(p_sun1, &hadc1);
-  
 
   for(;;)
   {
