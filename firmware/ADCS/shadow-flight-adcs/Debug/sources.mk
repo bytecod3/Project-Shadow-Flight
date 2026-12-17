@@ -23,6 +23,7 @@ C_DEPS :=
 # Every subdirectory with source files must be described here
 SUBDIRS := \
 Core/Drivers/ADXL345 \
+Core/Drivers/MLX90393 \
 Core/Drivers/TEMT6000X01 \
 Core/Src \
 Core/Startup \

@@ -1,4 +1,5 @@
 "./Core/Drivers/ADXL345/adxl345.o"
+"./Core/Drivers/MLX90393/mlx90393.o"
 "./Core/Drivers/TEMT6000X01/temt6000.o"
 "./Core/Src/freertos.o"
 "./Core/Src/main.o"

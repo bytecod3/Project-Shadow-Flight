@@ -1,0 +1,4 @@
+../Core/Drivers/MLX90393/mlx90393.c:18:19:MLX90393_init	1
+../Core/Drivers/MLX90393/mlx90393.c:34:19:MLX90393_read_register	1
+../Core/Drivers/MLX90393/mlx90393.c:41:19:MLX90393_read_registers	1
+../Core/Drivers/MLX90393/mlx90393.c:48:19:MLX90393_write_register	1

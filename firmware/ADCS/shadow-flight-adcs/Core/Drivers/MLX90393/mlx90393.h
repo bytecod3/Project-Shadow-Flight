@@ -10,6 +10,14 @@
 
 #include "stm32f4xx.h"
 
+
+/**
+ * Registers and definitions
+ */
+
+#define ADDR 			(0xAA)
+
+
 /**
  * @brief MLX90393 sensor struct
  *
@@ -17,11 +25,13 @@
 typedef struct {
 
 	I2C_HandleTypeDef* hi2c;
+	uint8_t sample_mode;
+	uint8_t address;
 
 	uint16_t raw_data[4];
-	float x_mag;
-	float y_mag;
-	float z_mag;
+	float x_mag_flux;
+	float y_mag_flux;
+	float z_mag_flux;
 	float temperature;
 
 } MLX90393;
@@ -40,7 +50,7 @@ extern MLX90393_t p_mlx90393;
 typedef enum {
 	BURST_MODE = 0,
 	SINGLE_MEASUREMENT_MODE,
-	WAKE_ON_CHANGE_MODE,
+	WAKE_ON_CHANGE_MODE
 } MLX_SAMPLING_MODE_t;
 
 extern MLX_SAMPLING_MODE_t sampling_mode;
