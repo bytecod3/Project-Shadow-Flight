@@ -1,6 +1,8 @@
 /*
  * @file mlx90393.h
  * @brief 3-axis magnetometer driver
+ * The MLX90393 uses a command -based communication protocol,
+ * a little bit different from the I2C direct request and read.
  * @date Dec 17, 2026
  * @author Edwin
  */
@@ -12,11 +14,31 @@
 
 
 /**
- * Registers and definitions
+ * @brief Registers and definitions
  */
-
 #define ADDR 			(0xAA)
 
+/**
+ * @brief Commands list
+ * The following commands are conditionally accepted
+ *
+ * MODE	____________________SYMBOL___________PURPOSE
+ * Start burst mode			SB				Continuously perform measurements
+ * Start wake-up on change	SW				Monitor for changes and wake up on accordingly
+ * Start single measurement	SM				Perform one measurement
+ * Read measurement			RM				Retrieve measurement results
+ * Read register			RR				Read an internal configuration register
+ * Write register			WR				Write to an internal configuration register
+ * Exit mode				EX				Exit the current operating mode
+ * Memory recall			HR				Recall stored configuration from non-volatile memory
+ * Memory store 			HS				Store configuration in non-volatile memory
+ * Reset					RT				Reset the sensor
+ *
+ */
+#define CMD_RESET			(0b11110000)
+#define CMD_MEM_STORE		(0b11100000)
+#define CMD_MEM_RECALL		(0b11010000)
+#define CMD_EXIT_MODE		(0b10000000)
 
 /**
  * @brief MLX90393 sensor struct

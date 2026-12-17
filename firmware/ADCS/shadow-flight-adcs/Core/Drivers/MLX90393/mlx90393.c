@@ -24,8 +24,6 @@ HAL_StatusTypeDef MLX90393_init(MLX90393_t p_sensor, I2C_HandleTypeDef* i2c_bus,
 	p_sensor->y_mag_flux = 0.0f;
 	p_sensor->z_mag_flux = 0.0f;
 
-
-
 }
 
 /**
