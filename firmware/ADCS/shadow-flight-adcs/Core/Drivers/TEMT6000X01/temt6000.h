@@ -18,6 +18,9 @@
 typedef struct TEMT6000 TEMT6000;
 typedef TEMT6000* TEMT6000_t;
 
+/**
+ * @brief TEMT6000 struct allows use of multiple bus for communication
+ */
 typedef struct TEMT6000 {
     uint8_t pin;
     uint16_t adc_val;
