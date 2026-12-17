@@ -35,10 +35,24 @@
  * Reset					RT				Reset the sensor
  *
  */
-#define CMD_RESET			(0b11110000)
-#define CMD_MEM_STORE		(0b11100000)
-#define CMD_MEM_RECALL		(0b11010000)
-#define CMD_EXIT_MODE		(0b10000000)
+#define CMD_RESET			(0xF0)
+#define CMD_MEM_STORE		(0xE0)
+#define CMD_MEM_RECALL		(0xD0)
+#define CMD_EXIT_MODE		(0x80)
+
+typedef enum {
+	CMD_SB = 0x1F, 		/* start burst mode */
+	CMD_SW = 0x2F,		// start wake-up on change
+	CMD_SM = 0x3F,
+	CMD_RM,
+	CMD_RR,
+	CMD_WR,
+	CMD_EX,
+	CMD_HR,
+	CMD_HS,
+	CMD_RT
+
+} MLX90393_Command_List_t;
 
 /**
  * @brief MLX90393 sensor struct
