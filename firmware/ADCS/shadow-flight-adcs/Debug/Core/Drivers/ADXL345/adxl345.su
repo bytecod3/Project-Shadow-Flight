@@ -1,0 +1,10 @@
+../Core/Drivers/ADXL345/adxl345.c:17:9:ADXL345_init	56	static
+../Core/Drivers/ADXL345/adxl345.c:63:6:ADXL345_read_acceleration	48	static
+../Core/Drivers/ADXL345/adxl345.c:83:6:ADXL345_standby	40	static
+../Core/Drivers/ADXL345/adxl345.c:97:6:ADXL345_activate_measurement	24	static
+../Core/Drivers/ADXL345/adxl345.c:114:6:ADXL345_sleep	24	static
+../Core/Drivers/ADXL345/adxl345.c:150:6:ADXL345_wakeup	24	static
+../Core/Drivers/ADXL345/adxl345.c:168:6:ADXL345_enable_single_tap	16	static
+../Core/Drivers/ADXL345/adxl345.c:173:19:ADXL345_read_register	40	static
+../Core/Drivers/ADXL345/adxl345.c:177:19:ADXL345_read_registers	40	static
+../Core/Drivers/ADXL345/adxl345.c:181:19:ADXL345_write_register	40	static

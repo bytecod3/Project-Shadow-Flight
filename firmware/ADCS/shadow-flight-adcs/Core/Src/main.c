@@ -25,6 +25,7 @@
 #include "config.h"
 #include "temt6000.h"
 #include "ads1015.h"
+#include "adxl345.h"
 
 /* USER CODE END Includes */
 
@@ -32,6 +33,7 @@
 /* USER CODE BEGIN PTD */
 
 void initialise_sun_sensors(void);
+void initialise_accelerometer(void);
 
 /* USER CODE END PTD */
 
@@ -98,6 +100,9 @@ void ADCS_monitor_tasks_task(void const* argument);
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
 
+/**
+ * @brief initialise sun sensors
+ */
 void initialise_sun_sensors(void) {
 	#if ADCS_CONVERTERS_ENABLE
 		sun_sensors_adc_ic_arr[0] = (sun_sensor_t){p_sun1, ADS_CH0};
@@ -124,6 +129,21 @@ void initialise_sun_sensors(void) {
 			TEMT6000_init(sun_sensors_raw_adc_arr[i].sensor, &hadc1, sun_sensors_raw_adc_arr[i]->adc_channel);
 		#endif
 	}
+}
+
+/**
+ * @brief Initialise accelerometer
+ */
+void initiliase_accelerometer(void){
+	uint8_t init_status = ADXL345_init(p_adxl345, &hi2c1);
+
+	if(init_status) {
+		// todo: append to systems init table
+	} else {
+		// append to systems init table
+		// report to system init handler
+	}
+
 }
 
 /* USER CODE END 0 */

@@ -17,6 +17,7 @@ RM := rm -rf
 -include Core/Startup/subdir.mk
 -include Core/Src/subdir.mk
 -include Core/Drivers/TEMT6000X01/subdir.mk
+-include Core/Drivers/ADXL345/subdir.mk
 -include objects.mk
 
 ifneq ($(MAKECMDGOALS),clean)

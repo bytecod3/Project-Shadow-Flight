@@ -27,25 +27,25 @@ Idx Name          Size      VMA       LMA       File off  Algn
                   ALLOC
  11 .ARM.attributes 00000030  00000000  00000000  000091f0  2**0
                   CONTENTS, READONLY
- 12 .debug_info   00014e59  00000000  00000000  00009220  2**0
+ 12 .debug_info   00014f01  00000000  00000000  00009220  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 13 .debug_abbrev 00003043  00000000  00000000  0001e079  2**0
+ 13 .debug_abbrev 00003042  00000000  00000000  0001e121  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 14 .debug_aranges 00001468  00000000  00000000  000210c0  2**3
+ 14 .debug_aranges 00001470  00000000  00000000  00021168  2**3
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 15 .debug_rnglists 00000ff5  00000000  00000000  00022528  2**0
+ 15 .debug_rnglists 00000ffb  00000000  00000000  000225d8  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 16 .debug_macro  000192f0  00000000  00000000  0002351d  2**0
+ 16 .debug_macro  00004987  00000000  00000000  000235d3  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 17 .debug_line   000172c9  00000000  00000000  0003c80d  2**0
+ 17 .debug_line   000174c7  00000000  00000000  00027f5a  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 18 .debug_str    0009a7cf  00000000  00000000  00053ad6  2**0
+ 18 .debug_str    0009a9b0  00000000  00000000  0003f421  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 19 .comment      00000043  00000000  00000000  000ee2a5  2**0
+ 19 .comment      00000043  00000000  00000000  000d9dd1  2**0
                   CONTENTS, READONLY
- 20 .debug_frame  000065ac  00000000  00000000  000ee2e8  2**2
+ 20 .debug_frame  000065d0  00000000  00000000  000d9e14  2**2
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 21 .debug_line_str 0000008f  00000000  00000000  000f4894  2**0
+ 21 .debug_line_str 0000008f  00000000  00000000  000e03e4  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
 
 Disassembly of section .text:
@@ -1335,11 +1335,11 @@ void vApplicationGetIdleTaskMemory( StaticTask_t **ppxIdleTaskTCBBuffer, StackTy
  8000f6c:	20000308 	.word	0x20000308
 
 08000f70 <initialise_sun_sensors>:
-/* USER CODE END PFP */
-
-/* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
 
+/**
+ * @brief initialise sun sensors
+ */
 void initialise_sun_sensors(void) {
  8000f70:	b580      	push	{r7, lr}
  8000f72:	b08e      	sub	sp, #56	@ 0x38
