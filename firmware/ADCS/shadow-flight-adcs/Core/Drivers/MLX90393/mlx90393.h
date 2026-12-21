@@ -1,7 +1,7 @@
 /*
  * @file mlx90393.h
  * @brief 3-axis magnetometer driver
- * The MLX90393 uses a command -based communication protocol,
+ * The MLX90393 uses a command-based communication protocol,
  * a little bit different from the I2C direct request and read.
  * @date Dec 17, 2026
  * @author Edwin
@@ -42,9 +42,9 @@
 
 typedef enum {
 	CMD_SB = 0x1F, 		/* start burst mode */
-	CMD_SW = 0x2F,		// start wake-up on change
+	CMD_SW = 0x2F,		/* start wake-up on change */
 	CMD_SM = 0x3F,
-	CMD_RM,
+	CMD_RM = 0x3F,
 	CMD_RR,
 	CMD_WR,
 	CMD_EX,
@@ -59,7 +59,6 @@ typedef enum {
  *
  */
 typedef struct {
-
 	I2C_HandleTypeDef* hi2c;
 	uint8_t sample_mode;
 	uint8_t address;
